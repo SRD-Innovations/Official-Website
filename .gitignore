@@ -12,7 +12,9 @@ yarn-error.log*
 .env.local
 .env.*.local
 
-# Build Outputs
+# Next.js Build Outputs
+.next/
+out/
 dist/
 build/
 .cache/
@@ -23,5 +25,5 @@ build/
 *.swp
 *.swo
 
-# Antigravity artifacts (local workspace state)
+# Antigravity artifacts
 .gemini/
