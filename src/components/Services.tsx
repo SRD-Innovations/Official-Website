@@ -51,7 +51,7 @@ export default function Services() {
         <div className="section-header">
           <div className="section-tag">Our Capabilities</div>
           <h2 className="section-title">End-to-End Technology Solutions</h2>
-          <p class="section-subtitle">
+          <p className="section-subtitle">
             From initial business requirements analysis to final cloud deployment, we deliver high-impact engineering services.
           </p>
         </div>

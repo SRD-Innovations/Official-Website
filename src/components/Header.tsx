@@ -27,7 +27,7 @@ export default function Header() {
       <div className="container h-full flex items-center justify-between" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '100%' }}>
         {/* Brand Logo */}
         <a href="#home" style={{ display: 'flex', alignItems: 'center', gap: '12px', fontWeight: 800, fontSize: '1.35rem' }}>
-          <div style={{ width: '42px', height: '42px', borderRadius: '12px', overflow: 'hidden', border: '1px solid rgba(0, 242, 254, 0.4)', position: 'relative', display: 'flex', alignItems: 'center', justifyCenter: 'center', background: 'rgba(14, 19, 31, 0.8)' }}>
+          <div style={{ width: '42px', height: '42px', borderRadius: '12px', overflow: 'hidden', border: '1px solid rgba(0, 242, 254, 0.4)', position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(14, 19, 31, 0.8)' }}>
             <Image
               src="/images/logo.jpg"
               alt="SRD Innovations Logo"
