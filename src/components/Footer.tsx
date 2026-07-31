@@ -1,33 +1,66 @@
 import Image from 'next/image';
+import { Facebook, Linkedin, Github } from 'lucide-react';
 
 export default function Footer() {
   return (
     <footer style={{ borderTop: '1px solid var(--border-subtle)', background: '#040609', padding: '60px 0 30px 0', color: 'var(--text-secondary)' }}>
       <div className="container">
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '40px', marginBottom: '50px' }}>
+          
+          {/* Company Branding & Social Links */}
           <div>
             <a href="#home" style={{ display: 'flex', alignItems: 'center', gap: '12px', fontWeight: 800, fontSize: '1.35rem', marginBottom: '16px' }}>
               <div style={{ width: '36px', height: '36px', borderRadius: '10px', overflow: 'hidden', border: '1px solid rgba(0, 242, 254, 0.4)' }}>
-                <Image src="/images/logo.jpg" alt="Logo" width={36} height={36} style={{ objectFit: 'cover' }} />
+                <Image src="/images/logo.jpg" alt="SRD Innovations Logo" width={36} height={36} style={{ objectFit: 'cover' }} />
               </div>
               <span className="font-heading">SRD <span className="text-cyan">Innovations</span></span>
             </a>
-            <p style={{ fontSize: '0.95rem', maxWidth: '360px' }}>
-              Building high-performance, resilient enterprise software and AI solutions.
+            <p style={{ fontSize: '0.95rem', maxWidth: '360px', marginBottom: '20px' }}>
+              Building high-performance, resilient enterprise software, mobile applications, and custom AI solutions.
             </p>
+
+            <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+              <a
+                href="https://www.facebook.com/share/1EKbnNxBNa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ width: '36px', height: '36px', borderRadius: '50%', background: 'rgba(24,119,242,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#1877F2', border: '1px solid rgba(24,119,242,0.4)' }}
+                aria-label="Facebook Page"
+                title="Facebook Page"
+              >
+                <Facebook size={18} />
+              </a>
+
+              <a
+                href="https://github.com/SRD-Innovations"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ width: '36px', height: '36px', borderRadius: '50%', background: 'rgba(255,255,255,0.05)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-secondary)', border: '1px solid var(--border-subtle)' }}
+                aria-label="GitHub Organization"
+                title="GitHub Organization"
+              >
+                <Github size={18} />
+              </a>
+
+              <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                <Linkedin size={14} color="#0A66C2" /> LinkedIn: Coming Soon
+              </span>
+            </div>
           </div>
 
+          {/* Navigation Links */}
           <div>
-            <h4 style={{ color: 'var(--text-primary)', marginBottom: '16px' }}>Quick Navigation</h4>
+            <h4 style={{ color: 'var(--text-primary)', marginBottom: '16px' }}>Quick Links</h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.9rem', listStyle: 'none' }}>
               <li><a href="#home">Home</a></li>
               <li><a href="#about">About Us</a></li>
               <li><a href="#services">Services</a></li>
-              <li><a href="#projects">Showcase</a></li>
-              <li><a href="#team">Founders & Team</a></li>
+              <li><a href="#team">Founders & Leadership</a></li>
+              <li><a href="#contact">Contact Us</a></li>
             </ul>
           </div>
 
+          {/* Governance & Specs */}
           <div>
             <h4 style={{ color: 'var(--text-primary)', marginBottom: '16px' }}>Project Governance</h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.9rem', listStyle: 'none' }}>
@@ -41,7 +74,7 @@ export default function Footer() {
 
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: '30px', borderTop: '1px solid var(--border-subtle)', fontSize: '0.9rem', flexWrap: 'wrap', gap: '16px' }}>
           <p>&copy; {new Date().getFullYear()} SRD Innovations. All rights reserved.</p>
-          <p style={{ color: 'var(--text-muted)' }}>Built with Next.js & React • Free Open-Source Architecture</p>
+          <p style={{ color: 'var(--text-muted)' }}>Built with Next.js 14 & React • Free Open-Source Architecture</p>
         </div>
       </div>
     </footer>
