@@ -49,6 +49,17 @@ export default function Footer() {
               </a>
 
               <a
+                href="https://www.linkedin.com/company/srd-innovation"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ width: '36px', height: '36px', borderRadius: '50%', background: 'rgba(10,102,194,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#0A66C2', border: '1px solid rgba(10,102,194,0.4)' }}
+                aria-label="LinkedIn Page"
+                title="LinkedIn Page"
+              >
+                <Linkedin size={18} />
+              </a>
+
+              <a
                 href="https://github.com/SRD-Innovations"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -58,10 +69,6 @@ export default function Footer() {
               >
                 <Github size={18} />
               </a>
-
-              <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
-                <Linkedin size={14} color="#0A66C2" /> LinkedIn: Coming Soon
-              </span>
             </div>
           </div>
 

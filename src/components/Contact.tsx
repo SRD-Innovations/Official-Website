@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Mail, Send, CheckCircle2, AlertCircle, Facebook } from 'lucide-react';
+import { Mail, Send, CheckCircle2, AlertCircle, Facebook, Linkedin } from 'lucide-react';
 
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '', _gotcha: '' });
@@ -61,8 +61,8 @@ export default function Contact() {
                 </div>
               </div>
 
-              {/* TikTok & Facebook Connections */}
-              <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginTop: '10px' }}>
+              {/* TikTok, Facebook & LinkedIn Connections */}
+              <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginTop: '10px', flexWrap: 'wrap' }}>
                 <a
                   href="https://www.tiktok.com/@srdinnovation?is_from_webapp=1&sender_device=pc"
                   target="_blank"
@@ -80,6 +80,15 @@ export default function Contact() {
                   style={{ padding: '8px 16px', fontSize: '0.85rem' }}
                 >
                   <Facebook size={16} color="#1877F2" /> Facebook Page
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/srd-innovation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary"
+                  style={{ padding: '8px 16px', fontSize: '0.85rem' }}
+                >
+                  <Linkedin size={16} color="#0A66C2" /> LinkedIn Page
                 </a>
               </div>
             </div>

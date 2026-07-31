@@ -38,22 +38,36 @@ export default function Header() {
           </a>
 
           {/* Desktop Navigation Links */}
-          <nav className="desktop-nav" style={{ display: 'flex', alignItems: 'center', gap: '32px' }}>
+          <nav className="desktop-nav" style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
             <a href="#home" style={{ color: 'var(--text-secondary)', fontWeight: 500, fontSize: '0.95rem' }}>Home</a>
             <a href="#about" style={{ color: 'var(--text-secondary)', fontWeight: 500, fontSize: '0.95rem' }}>About Us</a>
             <a href="#services" style={{ color: 'var(--text-secondary)', fontWeight: 500, fontSize: '0.95rem' }}>Services</a>
             <a href="#team" style={{ color: 'var(--text-secondary)', fontWeight: 500, fontSize: '0.95rem' }}>Founders & Team</a>
             
-            {/* Facebook Icon Link */}
-            <a
-              href="https://www.facebook.com/share/1EKbnNxBNa/"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ color: 'var(--text-secondary)', display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.9rem' }}
-              title="Official Facebook Page"
-            >
-              <Facebook size={18} color="#1877F2" />
-            </a>
+            {/* Social Links */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+              <a
+                href="https://www.facebook.com/share/1EKbnNxBNa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: 'var(--text-secondary)', display: 'flex', alignItems: 'center' }}
+                aria-label="Official Facebook Page"
+                title="Official Facebook Page"
+              >
+                <Facebook size={18} color="#1877F2" />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/company/srd-innovation"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: 'var(--text-secondary)', display: 'flex', alignItems: 'center' }}
+                aria-label="Official LinkedIn Page"
+                title="Official LinkedIn Page"
+              >
+                <Linkedin size={18} color="#0A66C2" />
+              </a>
+            </div>
 
             <a href="#contact" className="btn btn-primary" style={{ padding: '8px 20px' }}>Get In Touch</a>
           </nav>
@@ -84,6 +98,15 @@ export default function Header() {
           style={{ fontSize: '1.1rem', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '8px', color: '#1877F2' }}
         >
           <Facebook size={20} /> Facebook Page
+        </a>
+        <a
+          href="https://www.linkedin.com/company/srd-innovation"
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => setMobileOpen(false)}
+          style={{ fontSize: '1.1rem', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '8px', color: '#0A66C2' }}
+        >
+          <Linkedin size={20} /> LinkedIn Page
         </a>
         <a href="#contact" onClick={() => setMobileOpen(false)} className="btn btn-primary" style={{ marginTop: '16px', textAlign: 'center' }}>
           Get In Touch
