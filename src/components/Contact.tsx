@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Mail, Send, CheckCircle2, AlertCircle } from 'lucide-react';
+import { Mail, Send, CheckCircle2, AlertCircle, Facebook } from 'lucide-react';
 
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '', _gotcha: '' });
@@ -28,7 +28,7 @@ export default function Contact() {
         setToast({ message: data.error || 'Failed to submit message.', type: 'error' });
       }
     } catch (err) {
-      setToast({ message: 'Network error. Please email rasindu.srdinnovations@gmail.com directly.', type: 'error' });
+      setToast({ message: 'Network error. Please email info.srdinnovations@proton.me directly.', type: 'error' });
     } finally {
       setLoading(false);
       setTimeout(() => setToast(null), 5000);
@@ -45,7 +45,7 @@ export default function Contact() {
             <div className="section-tag">Get In Touch</div>
             <h2 className="section-title">Let’s Build Something Exceptional Together</h2>
             <p className="section-subtitle">
-              Have a software project, engineering consultation, or partnership inquiry? Submit your project details or reach out directly.
+              Have a software project, engineering consultation, or partnership inquiry? Submit your project details or contact our official channels.
             </p>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', marginTop: '32px' }}>
@@ -54,9 +54,33 @@ export default function Contact() {
                   <Mail size={20} />
                 </div>
                 <div>
-                  <h4 style={{ fontSize: '1rem', marginBottom: '2px' }}>Official Primary Email</h4>
-                  <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>rasindu.srdinnovations@gmail.com</p>
+                  <h4 style={{ fontSize: '1rem', marginBottom: '2px' }}>Official Company Email</h4>
+                  <a href="mailto:info.srdinnovations@proton.me" style={{ color: 'var(--accent-cyan)', fontSize: '0.95rem', fontWeight: 600 }}>
+                    info.srdinnovations@proton.me
+                  </a>
                 </div>
+              </div>
+
+              {/* TikTok & Facebook Connections */}
+              <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginTop: '10px' }}>
+                <a
+                  href="https://www.tiktok.com/@srdinnovation?is_from_webapp=1&sender_device=pc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary"
+                  style={{ padding: '8px 16px', fontSize: '0.85rem' }}
+                >
+                  TikTok @srdinnovation
+                </a>
+                <a
+                  href="https://www.facebook.com/share/1EKbnNxBNa/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary"
+                  style={{ padding: '8px 16px', fontSize: '0.85rem' }}
+                >
+                  <Facebook size={16} color="#1877F2" /> Facebook Page
+                </a>
               </div>
             </div>
           </div>
@@ -96,7 +120,7 @@ export default function Contact() {
                   type="text"
                   value={formData.subject}
                   onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                  placeholder="Project Consultation / Engineering Inquiry"
+                  placeholder="Project Consultation / Client Inquiry"
                   style={{ width: '100%', padding: '14px 18px', borderRadius: '8px', background: 'rgba(255,255,255,0.04)', border: '1px solid var(--border-subtle)', color: 'var(--text-primary)' }}
                 />
               </div>

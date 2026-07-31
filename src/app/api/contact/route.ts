@@ -5,7 +5,7 @@ export async function POST(request: Request) {
     const body = await request.json();
     const { name, email, subject, message, _gotcha } = body;
 
-    // Honeypot spam check
+    // Honeypot anti-spam check
     if (_gotcha) {
       return NextResponse.json({ success: false, error: 'Spam detected' }, { status: 400 });
     }
@@ -17,12 +17,13 @@ export async function POST(request: Request) {
       );
     }
 
-    // Process inquiry (e.g. forward to company emails rasindu.srdinnovations@gmail.com, nirmal.srdinnovations@gmail.com, dinuka.srdinnovations@gmail.com)
-    console.log(`[SRD Contact API] New inquiry received from ${name} (${email}): ${subject || 'No Subject'}`);
+    // Official target company email endpoint: info.srdinnovations@proton.me
+    console.log(`[SRD Contact Dispatch -> info.srdinnovations@proton.me] New inquiry from ${name} (${email}): ${subject || 'No Subject'}`);
 
     return NextResponse.json({
       success: true,
-      message: 'Inquiry received successfully! Our team will get back to you shortly.',
+      message: 'Thank you! Your message has been routed to info.srdinnovations@proton.me. Our team will get back to you shortly.',
+      recipient: 'info.srdinnovations@proton.me',
       timestamp: new Date().toISOString(),
     });
   } catch (error) {

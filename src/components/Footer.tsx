@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Facebook, Linkedin, Github } from 'lucide-react';
+import { Facebook, Linkedin, Github, Mail } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="container">
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '40px', marginBottom: '50px' }}>
           
-          {/* Company Branding & Social Links */}
+          {/* Company Branding & Official Social Channels */}
           <div>
             <a href="#home" style={{ display: 'flex', alignItems: 'center', gap: '12px', fontWeight: 800, fontSize: '1.35rem', marginBottom: '16px' }}>
               <div style={{ width: '36px', height: '36px', borderRadius: '10px', overflow: 'hidden', border: '1px solid rgba(0, 242, 254, 0.4)' }}>
@@ -16,10 +16,27 @@ export default function Footer() {
               <span className="font-heading">SRD <span className="text-cyan">Innovations</span></span>
             </a>
             <p style={{ fontSize: '0.95rem', maxWidth: '360px', marginBottom: '20px' }}>
-              Building high-performance, resilient enterprise software, mobile applications, and custom AI solutions.
+              Building high-performance software systems, enterprise mobile apps, and custom AI solutions.
             </p>
 
-            <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+            {/* Email & Channels */}
+            <div style={{ marginBottom: '16px', fontSize: '0.9rem' }}>
+              <a href="mailto:info.srdinnovations@proton.me" style={{ color: 'var(--accent-cyan)', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+                <Mail size={16} /> info.srdinnovations@proton.me
+              </a>
+            </div>
+
+            <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: 'wrap' }}>
+              <a
+                href="https://www.tiktok.com/@srdinnovation?is_from_webapp=1&sender_device=pc"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ padding: '6px 14px', borderRadius: '9999px', background: 'rgba(255,255,255,0.08)', color: '#fff', fontSize: '0.8rem', fontWeight: 600 }}
+                title="TikTok Account"
+              >
+                TikTok @srdinnovation
+              </a>
+
               <a
                 href="https://www.facebook.com/share/1EKbnNxBNa/"
                 target="_blank"
@@ -48,7 +65,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Navigation Links */}
+          {/* Quick Links */}
           <div>
             <h4 style={{ color: 'var(--text-primary)', marginBottom: '16px' }}>Quick Links</h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.9rem', listStyle: 'none' }}>
