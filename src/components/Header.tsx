@@ -4,6 +4,12 @@ import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { Menu, X, Facebook, Linkedin } from 'lucide-react';
 
+const TikTokIcon = ({ size = 18 }: { size?: number }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="#00f2fe">
+    <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 2.441 6.338 6.338 0 0 0-1.077 3.655 6.39 6.39 0 0 0 6.388 6.388c3.528 0 6.389-2.861 6.389-6.389V7.99a8.214 8.214 0 0 0 4.928 1.62V6.166a4.78 4.78 0 0 1-2.001-.48z"/>
+  </svg>
+);
+
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -44,8 +50,19 @@ export default function Header() {
             <a href="#services" style={{ color: 'var(--text-secondary)', fontWeight: 500, fontSize: '0.95rem' }}>Services</a>
             <a href="#team" style={{ color: 'var(--text-secondary)', fontWeight: 500, fontSize: '0.95rem' }}>Founders & Team</a>
             
-            {/* Social Links */}
+            {/* Social Icons */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+              <a
+                href="https://www.tiktok.com/@srdinnovation?is_from_webapp=1&sender_device=pc"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: 'var(--text-secondary)', display: 'flex', alignItems: 'center' }}
+                aria-label="Official TikTok"
+                title="Official TikTok Account"
+              >
+                <TikTokIcon size={18} />
+              </a>
+
               <a
                 href="https://www.facebook.com/share/1EKbnNxBNa/"
                 target="_blank"
@@ -90,6 +107,15 @@ export default function Header() {
         <a href="#about" onClick={() => setMobileOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>About Us</a>
         <a href="#services" onClick={() => setMobileOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Services</a>
         <a href="#team" onClick={() => setMobileOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Founders & Team</a>
+        <a
+          href="https://www.tiktok.com/@srdinnovation?is_from_webapp=1&sender_device=pc"
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => setMobileOpen(false)}
+          style={{ fontSize: '1.1rem', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '8px', color: '#00f2fe' }}
+        >
+          <TikTokIcon size={20} /> TikTok Account
+        </a>
         <a
           href="https://www.facebook.com/share/1EKbnNxBNa/"
           target="_blank"

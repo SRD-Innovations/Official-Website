@@ -3,6 +3,12 @@
 import { useState } from 'react';
 import { Mail, Send, CheckCircle2, AlertCircle, Facebook, Linkedin } from 'lucide-react';
 
+const TikTokIcon = ({ size = 16 }: { size?: number }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="#00f2fe">
+    <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 2.441 6.338 6.338 0 0 0-1.077 3.655 6.39 6.39 0 0 0 6.388 6.388c3.528 0 6.389-2.861 6.389-6.389V7.99a8.214 8.214 0 0 0 4.928 1.62V6.166a4.78 4.78 0 0 1-2.001-.48z"/>
+  </svg>
+);
+
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '', _gotcha: '' });
   const [loading, setLoading] = useState(false);
@@ -70,7 +76,7 @@ export default function Contact() {
                   className="btn btn-secondary"
                   style={{ padding: '8px 16px', fontSize: '0.85rem' }}
                 >
-                  TikTok @srdinnovation
+                  <TikTokIcon size={16} /> TikTok @srdinnovation
                 </a>
                 <a
                   href="https://www.facebook.com/share/1EKbnNxBNa/"

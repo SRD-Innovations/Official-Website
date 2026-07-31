@@ -9,18 +9,18 @@ interface TeamMember {
 export default function Team() {
   const founders: TeamMember[] = [
     {
-      name: 'Nirmal Sandaru',
+      name: 'Sandaru Nirmal',
       role: 'Co-Founder & Business Analyst',
       image: '/images/nirmal.png'
     },
     {
-      name: 'Dinuka',
+      name: 'Dinuka Niroshan',
       role: 'Co-Founder & Project Manager',
       image: '/images/dinuka.jpg'
     },
     {
-      name: 'Rasindu',
-      role: 'Co-Founder & Lead Developer',
+      name: 'Rasindu Appuhami',
+      role: 'Developer',
       image: '/images/rasindu.png'
     }
   ];
@@ -30,13 +30,13 @@ export default function Team() {
       <div className="container">
         <div className="section-header">
           <div className="section-tag">Leadership</div>
-          <h2 className="section-title">Meet the Founders of SRD Innovations</h2>
+          <h2 className="section-title">Meet the Founders & Team</h2>
           <p className="section-subtitle">
             Cross-functional leadership ensuring business value, structured project management, and high-caliber software execution.
           </p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '30px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '30px' }}>
           {founders.map((m, i) => (
             <article key={i} className="glass-card" style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
               
